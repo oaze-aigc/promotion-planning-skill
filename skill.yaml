@@ -1,0 +1,6 @@
+name: "promotion_planning"
+title: "促销活动策划"
+description: "触发词「帮我策划促销」。电商促销活动策划：围绕活动目标（拉新/清仓/冲量/会员复购）设计满减、优惠券、赠品、限时折扣等玩法，测算让利成本与盈亏平衡，排活动节奏与页面/客服/仓配配合清单。适用于大促、店庆、新品首发、清仓等场景。"
+category: "Work and knowledge"
+include_in_prompt: true
+version: "0.1.0"
